@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Eco Rooms"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_green"
+        android:padding="16dp" />
+
+    <EditText
+        android:id="@+id/etRoomSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search rooms..."
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        android:padding="10dp"
+        android:background="@drawable/rounded_input" />
+
+    <RadioGroup
+        android:id="@+id/rgPriceFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <RadioButton
+            android:id="@+id/rbAll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All"
+            android:checked="true"
+            android:textColor="@color/primary_green" />
+
+        <RadioButton
+            android:id="@+id/rbBudget"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Under $100"
+            android:textColor="@color/primary_green" />
+
+        <RadioButton
+            android:id="@+id/rbMid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$100-$180"
+            android:textColor="@color/primary_green" />
+
+        <RadioButton
+            android:id="@+id/rbLuxury"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$180+"
+            android:textColor="@color/primary_green" />
+
+    </RadioGroup>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewRooms"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp" />
+
+</LinearLayout>
